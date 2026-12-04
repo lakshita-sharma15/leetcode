@@ -96,6 +96,7 @@
 | [0097-interleaving-string](https://github.com/lakshita-sharma15/leetcode/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/lakshita-sharma15/leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lakshita-sharma15/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0241-different-ways-to-add-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0458-poor-pigs](https://github.com/lakshita-sharma15/leetcode/tree/master/0458-poor-pigs) |
 ## Two Pointers
 |  |
@@ -144,6 +145,7 @@
 | [0125-valid-palindrome](https://github.com/lakshita-sharma15/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/lakshita-sharma15/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/lakshita-sharma15/leetcode/tree/master/0205-isomorphic-strings) |
+| [0241-different-ways-to-add-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/lakshita-sharma15/leetcode/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/lakshita-sharma15/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/lakshita-sharma15/leetcode/tree/master/0344-reverse-string) |
@@ -164,6 +166,7 @@
 | [0050-powx-n](https://github.com/lakshita-sharma15/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/lakshita-sharma15/leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/lakshita-sharma15/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0241-different-ways-to-add-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [1922-count-good-numbers](https://github.com/lakshita-sharma15/leetcode/tree/master/1922-count-good-numbers) |
 ## Matrix
 |  |
@@ -308,6 +311,7 @@
 | [0009-palindrome-number](https://github.com/lakshita-sharma15/leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/lakshita-sharma15/leetcode/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/lakshita-sharma15/leetcode/tree/master/0202-happy-number) |
+| [0241-different-ways-to-add-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/lakshita-sharma15/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/lakshita-sharma15/leetcode/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/lakshita-sharma15/leetcode/tree/master/0412-fizz-buzz) |
@@ -318,6 +322,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0022-generate-parentheses) |
+| [0241-different-ways-to-add-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Number Theory
@@ -356,4 +361,8 @@
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/lakshita-sharma15/leetcode/tree/master/0197-rising-temperature) |
+## Memoization
+|  |
+| ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 <!---LeetCode Topics End-->
