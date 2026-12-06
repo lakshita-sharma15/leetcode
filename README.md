@@ -40,6 +40,7 @@
 | [0283-move-zeroes](https://github.com/lakshita-sharma15/leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/lakshita-sharma15/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/lakshita-sharma15/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0789-escape-the-ghosts](https://github.com/lakshita-sharma15/leetcode/tree/master/0789-escape-the-ghosts) |
 | [0875-koko-eating-bananas](https://github.com/lakshita-sharma15/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/lakshita-sharma15/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lakshita-sharma15/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -316,6 +317,7 @@
 | [0263-ugly-number](https://github.com/lakshita-sharma15/leetcode/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/lakshita-sharma15/leetcode/tree/master/0412-fizz-buzz) |
 | [0458-poor-pigs](https://github.com/lakshita-sharma15/leetcode/tree/master/0458-poor-pigs) |
+| [0789-escape-the-ghosts](https://github.com/lakshita-sharma15/leetcode/tree/master/0789-escape-the-ghosts) |
 | [1903-largest-odd-number-in-string](https://github.com/lakshita-sharma15/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/lakshita-sharma15/leetcode/tree/master/1922-count-good-numbers) |
 ## Bracket Sequences
