@@ -99,6 +99,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lakshita-sharma15/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0241-different-ways-to-add-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0458-poor-pigs](https://github.com/lakshita-sharma15/leetcode/tree/master/0458-poor-pigs) |
+| [0730-count-different-palindromic-subsequences](https://github.com/lakshita-sharma15/leetcode/tree/master/0730-count-different-palindromic-subsequences) |
 ## Two Pointers
 |  |
 | ------- |
@@ -152,6 +153,7 @@
 | [0344-reverse-string](https://github.com/lakshita-sharma15/leetcode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/lakshita-sharma15/leetcode/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/lakshita-sharma15/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0730-count-different-palindromic-subsequences](https://github.com/lakshita-sharma15/leetcode/tree/master/0730-count-different-palindromic-subsequences) |
 | [0784-letter-case-permutation](https://github.com/lakshita-sharma15/leetcode/tree/master/0784-letter-case-permutation) |
 | [0796-rotate-string](https://github.com/lakshita-sharma15/leetcode/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/1021-remove-outermost-parentheses) |
