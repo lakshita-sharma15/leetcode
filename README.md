@@ -366,6 +366,7 @@
 | ------- |
 | [0197-rising-temperature](https://github.com/lakshita-sharma15/leetcode/tree/master/0197-rising-temperature) |
 | [0595-big-countries](https://github.com/lakshita-sharma15/leetcode/tree/master/0595-big-countries) |
+| [1148-article-views-i](https://github.com/lakshita-sharma15/leetcode/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/lakshita-sharma15/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Memoization
 |  |
