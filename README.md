@@ -43,6 +43,7 @@
 | [0789-escape-the-ghosts](https://github.com/lakshita-sharma15/leetcode/tree/master/0789-escape-the-ghosts) |
 | [0875-koko-eating-bananas](https://github.com/lakshita-sharma15/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/lakshita-sharma15/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/lakshita-sharma15/leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/lakshita-sharma15/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -158,6 +159,7 @@
 | [0796-rotate-string](https://github.com/lakshita-sharma15/leetcode/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/lakshita-sharma15/leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1903-largest-odd-number-in-string](https://github.com/lakshita-sharma15/leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Recursion
 |  |
