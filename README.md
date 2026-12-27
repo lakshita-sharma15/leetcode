@@ -307,6 +307,7 @@
 | [0020-valid-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/lakshita-sharma15/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/lakshita-sharma15/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0901-online-stock-span](https://github.com/lakshita-sharma15/leetcode/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Greedy
@@ -319,6 +320,7 @@
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/lakshita-sharma15/leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0901-online-stock-span](https://github.com/lakshita-sharma15/leetcode/tree/master/0901-online-stock-span) |
 ## Math
 |  |
 | ------- |
@@ -401,4 +403,12 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/lakshita-sharma15/leetcode/tree/master/0164-maximum-gap) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/lakshita-sharma15/leetcode/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/lakshita-sharma15/leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
