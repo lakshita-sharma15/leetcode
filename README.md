@@ -390,6 +390,7 @@
 | [0595-big-countries](https://github.com/lakshita-sharma15/leetcode/tree/master/0595-big-countries) |
 | [1068-product-sales-analysis-i](https://github.com/lakshita-sharma15/leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/lakshita-sharma15/leetcode/tree/master/1148-article-views-i) |
+| [1158-market-analysis-i](https://github.com/lakshita-sharma15/leetcode/tree/master/1158-market-analysis-i) |
 | [1251-average-selling-price](https://github.com/lakshita-sharma15/leetcode/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/lakshita-sharma15/leetcode/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/lakshita-sharma15/leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
