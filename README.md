@@ -305,6 +305,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/lakshita-sharma15/leetcode/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/lakshita-sharma15/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/lakshita-sharma15/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/lakshita-sharma15/leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0901-online-stock-span](https://github.com/lakshita-sharma15/leetcode/tree/master/0901-online-stock-span) |
@@ -406,9 +407,14 @@
 ## Design
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/lakshita-sharma15/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0901-online-stock-span](https://github.com/lakshita-sharma15/leetcode/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/lakshita-sharma15/leetcode/tree/master/0901-online-stock-span) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/lakshita-sharma15/leetcode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
