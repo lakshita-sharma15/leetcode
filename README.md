@@ -389,6 +389,7 @@
 | [0197-rising-temperature](https://github.com/lakshita-sharma15/leetcode/tree/master/0197-rising-temperature) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/lakshita-sharma15/leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0595-big-countries](https://github.com/lakshita-sharma15/leetcode/tree/master/0595-big-countries) |
+| [1045-customers-who-bought-all-products](https://github.com/lakshita-sharma15/leetcode/tree/master/1045-customers-who-bought-all-products) |
 | [1068-product-sales-analysis-i](https://github.com/lakshita-sharma15/leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/lakshita-sharma15/leetcode/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/lakshita-sharma15/leetcode/tree/master/1148-article-views-i) |
